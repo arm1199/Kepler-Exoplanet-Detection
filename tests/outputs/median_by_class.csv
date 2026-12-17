@@ -1,0 +1,4 @@
+koi_disposition,koi_period,koi_duration,koi_depth,koi_impact,koi_model_snr,koi_steff,koi_srad,koi_kepmag,koi_prad
+CANDIDATE,10.101503455,3.4255,213.1,0.4115,12.0,5745.0,1.0045,14.696000000000002,1.63
+CONFIRMED,11.32977062,3.4872,448.8,0.4125,28.6,5616.5,0.9635,14.619,2.16
+FALSE POSITIVE,3.951405455,4.03025,807.8,0.729,47.7,5853.0,1.005,14.4865,17.06

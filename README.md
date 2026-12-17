@@ -1,6 +1,8 @@
+# Supervisor Varazdat Avetisyan
+**Complete end-to-end third-year university machine learning project** using NASA's Kepler Q1–Q17 DR25 KOI table.
 # Beyond Our Solar System — A Kepler Exoplanet ML Project
 
-**Complete end-to-end third-year university machine learning project** using NASA's Kepler Q1–Q17 DR25 KOI table.
+
 
 ## ⚠ Data integrity first
 

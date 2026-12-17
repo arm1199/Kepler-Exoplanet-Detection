@@ -113,7 +113,3 @@ The dataset consists of selected, catalog-fitted parameters, not raw photometric
 - Thompson et al. (2018), Planetary Candidates Observed by Kepler (ApJS, 235, 38)
 - scikit-learn User Guide: https://scikit-learn.org/stable/user_guide.html
 
-## How to defend the project
-
-Read `DEFENSE_GUIDE.md`: it explains each major methodological decision, terms, expected professor questions and limitations.
-# Kepler-Exoplanet-Detection

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"><title>Kepler AI Explorer</title></head>
+<body>
+<nav id="nav"></nav>
+<div id="cases"></div>
+<section id="report" hidden></section>
+<div id="deck">
+<main id="stage">
+<div id="space"></div>
+<header><b>KEPLER <span>AI EXPLORER</span></b><div><button id="cinema" aria-pressed="false">◉ Cinematic</button> <button id="reset">↺ Reset camera</button></div></header>
+<div id="intro"><small>KEPLER MISSION &nbsp; / &nbsp; DR25</small><h1 id="name"></h1>
+<p id="story"></p><button class="primary" id="explore">Explore planet &nbsp; →</button></div>
+<button id="tag" aria-label="Explore system"></button>
+<div id="foot">Drag to rotate · Scroll or pinch to zoom<br>Artist’s rendering · Illustrative textures, atmosphere, scale and timing</div>
+</main>
+<aside hidden>
+<small id="identity"></small><h2 id="object"></h2>
+<div id="details"></div>
+<div id="tabs"></div>
+<div id="lesson">
+<div class="line"><strong id="title"></strong><button id="replay">↻ Replay</button></div>
+<div id="actual"></div><p id="explain"></p>
+<div class="line" id="scope"><span>Kepler telescope view · simulated</span><label><input type="checkbox" id="noise"> Noise</label></div>
+<canvas id="plot" width="840" height="414"></canvas>
+<div class="line"><label for="experiment">Simulation only</label><output id="trial"></output></div>
+<input id="experiment" type="range"><button id="restore">Restore catalog value</button>
+</div>
+<button class="primary" id="analyze">Analyze with AI &nbsp; →</button>
+<div id="answer" hidden aria-live="polite"></div>
+</aside></div>
+<script type="module" src="main.js"></script></body></html>

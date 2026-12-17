@@ -1,0 +1,28 @@
+{
+  "data_mode": "SYNTHETIC_DEMO_NOT_NASA",
+  "source": "SYNTHETIC_DEMO_NOT_NASA",
+  "original_table": "q1_q17_dr25_koi",
+  "created_utc": "2026-10-29T19:52:08.414384+00:00",
+  "row_count_raw": 480,
+  "row_count_clean": 480,
+  "raw_file_sha256": null,
+  "official_query": null,
+  "features": [
+    "koi_period",
+    "koi_duration",
+    "koi_depth",
+    "koi_impact",
+    "koi_model_snr",
+    "koi_steff",
+    "koi_srad",
+    "koi_kepmag"
+  ],
+  "cleaning": {
+    "raw_rows": 480,
+    "exact_duplicates_removed": 0,
+    "missing_id_removed": 0,
+    "unrecognized_labels_removed": 0,
+    "clean_rows": 480,
+    "unique_host_stars": 240
+  }
+}

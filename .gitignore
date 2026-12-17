@@ -1,7 +1,1 @@
-__pycache__/
-.pytest_cache/
-.ipynb_checkpoints/
-outputs/
-preview/
-data/*.csv
-*.joblib
+

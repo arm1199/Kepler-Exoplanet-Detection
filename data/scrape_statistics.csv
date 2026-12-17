@@ -1,0 +1,6 @@
+source,retrieved_utc,scanned,saved,invalid,duplicates,missing_optional
+https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html,2026-11-27T12:53:16.625551+00:00,8,8,0,0,0
+https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-10,2026-11-27T12:53:18.114404+00:00,3,3,0,0,2
+https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-22,2026-11-27T12:53:19.461128+00:00,1,1,0,0,0
+https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-62,2026-11-27T12:53:21.122717+00:00,5,5,0,0,4
+https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-90,2026-11-27T12:53:23.807920+00:00,8,8,0,0,7

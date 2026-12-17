@@ -1,0 +1,56 @@
+{
+  "provenance": {
+    "data_mode": "REAL_NASA_CSV",
+    "source": "NASA Exoplanet Archive, Kepler Q1-Q17 DR25 KOI table",
+    "original_table": "q1_q17_dr25_koi",
+    "created_utc": "2026-11-27T12:25:08.028572+00:00",
+    "row_count_raw": 8054,
+    "row_count_clean": 8054,
+    "raw_file_sha256": "eecf21bda81a4b8f2558415851bdf149139ffbcbfffd561b49f2f2ba30b99aff",
+    "project_download_query": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+kepid%2Ckepoi_name%2Ckoi_disposition%2Ckoi_pdisposition%2Ckoi_period%2Ckoi_duration%2Ckoi_depth%2Ckoi_impact%2Ckoi_model_snr%2Ckoi_steff%2Ckoi_srad%2Ckoi_kepmag%2Ckoi_prad%2Ckoi_fpflag_nt%2Ckoi_fpflag_ss%2Ckoi_fpflag_co%2Ckoi_fpflag_ec+FROM+q1_q17_dr25_koi&format=csv",
+    "features": [
+      "koi_period",
+      "koi_duration",
+      "koi_depth",
+      "koi_impact",
+      "koi_model_snr",
+      "koi_steff",
+      "koi_srad",
+      "koi_kepmag"
+    ],
+    "cleaning": {
+      "raw_rows": 8054,
+      "exact_duplicates_removed": 0,
+      "missing_id_removed": 0,
+      "unrecognized_labels_removed": 0,
+      "clean_rows": 8054,
+      "unique_host_stars": 6923
+    }
+  },
+  "model": {
+    "selected_model": "Random forest",
+    "selection_basis": "Highest training-only grouped 3-fold mean macro F1",
+    "split_method": "5-fold StratifiedGroupKFold first fold; grouped 3-fold CV on remaining training hosts",
+    "train_rows": 6441,
+    "test_rows": 1613,
+    "train_hosts": 5535,
+    "test_hosts": 1388,
+    "test_label_counts": {
+      "FALSE POSITIVE": 794,
+      "CONFIRMED": 547,
+      "CANDIDATE": 272
+    },
+    "selected_test_macro_f1": 0.7514925335874306,
+    "selected_test_accuracy": 0.7960322380657161,
+    "features": [
+      "koi_period",
+      "koi_duration",
+      "koi_depth",
+      "koi_impact",
+      "koi_model_snr",
+      "koi_steff",
+      "koi_srad",
+      "koi_kepmag"
+    ]
+  }
+}

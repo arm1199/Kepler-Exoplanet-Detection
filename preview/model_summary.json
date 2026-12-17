@@ -1,0 +1,26 @@
+{
+  "selected_model": "Random forest",
+  "selection_basis": "Highest training-only grouped 3-fold mean macro F1",
+  "split_method": "5-fold StratifiedGroupKFold first fold; grouped 3-fold CV on remaining training hosts",
+  "train_rows": 384,
+  "test_rows": 96,
+  "train_hosts": 192,
+  "test_hosts": 48,
+  "test_label_counts": {
+    "CANDIDATE": 33,
+    "FALSE POSITIVE": 32,
+    "CONFIRMED": 31
+  },
+  "selected_test_macro_f1": 0.40039046570426556,
+  "selected_test_accuracy": 0.3958333333333333,
+  "features": [
+    "koi_period",
+    "koi_duration",
+    "koi_depth",
+    "koi_impact",
+    "koi_model_snr",
+    "koi_steff",
+    "koi_srad",
+    "koi_kepmag"
+  ]
+}

@@ -34,7 +34,7 @@ The project combines real astronomical data, machine learning, scientific analys
 | Resource | Link |
 |---|---|
 | 🌍 Live Application | [Launch Kepler AI Explorer](https://kepler-exoplanet-detection-kib3mdzdjyerjeph2ghlxb.streamlit.app/) |
-| 📓 Google Colab | [Open ML Notebook]([COLAB_URL](https://colab.research.google.com/drive/1AKE1jwVS9pDTX1hBSNNGQSn4dmoX8_6j)) |
+| 📓 Google Colab | [Open ML Notebook]((https://colab.research.google.com/drive/1AKE1jwVS9pDTX1hBSNNGQSn4dmoX8_6j)) |
 
 ---
 

@@ -61,12 +61,12 @@ The project combines real astronomical data, machine learning, scientific analys
 
 | Field | Information |
 |---|---|
-| **University** | [French University In Armenia] |
+| **University** | French University In Armenia |
 | **Faculty** | Applied Mathematics and Computer Science |
 | **Course** | Machine Learning Algorithms |
 | **Academic Year** | Third Year, 2026–2027 |
-| **Supervisor** | Varazdat Avetisyan,PhD ||Varujan Baghdasaryan
-| **Authors** | [Arman Ter-Stepanyan] and [Gegham Kirakosyan] |
+| **Supervisors** | Varazdat Avetisyan,PhD andVarujan Baghdasaryan|
+| **Authors** | Arman Ter-StepanyaN and Gegham Kirakosyan |
 
 ---
 

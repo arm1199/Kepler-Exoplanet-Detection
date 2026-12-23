@@ -65,7 +65,7 @@ The project combines real astronomical data, machine learning, scientific analys
 | **Faculty** | Applied Mathematics and Computer Science |
 | **Course** | Machine Learning Algorithms |
 | **Academic Year** | Third Year, 2026–2027 |
-| **Supervisors** | Varazdat Avetisyan,PhD andVarujan Baghdasaryan|
+| **Supervisors** | Varazdat Avetisyan,PhD and Varujan Baghdasaryan|
 | **Authors** | Arman Ter-StepanyaN and Gegham Kirakosyan |
 
 ---

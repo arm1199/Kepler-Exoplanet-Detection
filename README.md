@@ -33,8 +33,8 @@ The project combines real astronomical data, machine learning, scientific analys
 
 | Resource | Link |
 |---|---|
-| 🌍 Live Application | [Launch Kepler AI Explorer](STREAMLIT_URL) |
-| 📓 Google Colab | [Open ML Notebook](COLAB_URL) |
+| 🌍 Live Application | [Launch Kepler AI Explorer](https://kepler-exoplanet-detection-kib3mdzdjyerjeph2ghlxb.streamlit.app/) |
+| 📓 Google Colab | [Open ML Notebook]([COLAB_URL](https://colab.research.google.com/drive/1AKE1jwVS9pDTX1hBSNNGQSn4dmoX8_6j)) |
 
 ---
 
@@ -61,12 +61,12 @@ The project combines real astronomical data, machine learning, scientific analys
 
 | Field | Information |
 |---|---|
-| **University** | [University name] |
+| **University** | [French University In Armenia] |
 | **Faculty** | Applied Mathematics and Computer Science |
 | **Course** | Machine Learning Algorithms |
 | **Academic Year** | Third Year, 2026–2027 |
-| **Supervisor** | Varazdat Avetisyan |
-| **Authors** | [Your full name] and [Teammate's full name] |
+| **Supervisor** | Varazdat Avetisyan,PhD ||Varujan Baghdasaryan
+| **Authors** | [Arman Ter-Stepanyan] and [Gegham Kirakosyan] |
 
 ---
 
